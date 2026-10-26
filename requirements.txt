@@ -1,0 +1,7 @@
+tensorflow-datasets
+tensorflow-hub
+tf-keras
+transformers
+sentencepiece
+pandas
+matplotlib
